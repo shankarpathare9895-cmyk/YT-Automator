@@ -51,7 +51,8 @@ class FormatSpec:
 
 FORMATS: dict[str, FormatSpec] = {
     "short": FormatSpec("short", (1080, 1920), "portrait", 2.4, "9:16", 65, 130, 15, 75),
-    "long": FormatSpec("long", (1920, 1080), "landscape", 4.5, "16:9", 600, 1300, 180, 900),
+    "long": FormatSpec("long", (1920, 1080), "landscape", 4.5, "16:9", 1100, 1450, 480, 620),
+    
 }
 
 
